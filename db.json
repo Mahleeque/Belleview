@@ -1,0 +1,35 @@
+{
+  "products": [
+    { "src": "white.jpg", "id": 1, "name": "Professional Whitening Toothpaste", "category": "toothpaste", "price": "$12.99" },
+    { "src": "sensitive.jpg", "id": 2, "name": "Sensitive Teeth Formula", "category": "toothpaste", "price": "$9.99" },
+    { "src": "flo.jpg", "id": 3, "name": "Fluoride Protection Plus", "category": "toothpaste", "price": "$8.99" },
+    { "src": "herbs.jpg", "id": 4, "name": "Natural Herbal Toothpaste", "category": "toothpaste", "price": "$11.99" },
+    { "src": "manual.jpg", "id": 6, "name": "Soft Bristle Manual Brush", "category": "brushes", "price": "$4.99" },
+    { "src": "medium.jpg", "id": 7, "name": "Medium Bristle Pro Brush", "category": "brushes", "price": "$5.99" },
+    { "src": "travel.jpg", "id": 9, "name": "Travel Size Compact Brush", "category": "brushes", "price": "$3.99" },
+    { "src": "ortho2.jpg", "id": 10, "name": "Orthodontic Specialty Brush", "category": "brushes", "price": "$7.99" },
+    { "src": "electric.jpg", "id": 11, "name": "Electric Toothbrush Pro", "category": "electrical", "price": "$89.99" },
+    { "src": "water.jpg", "id": 12, "name": "Water Flosser Deluxe", "category": "electrical", "price": "$79.99" },
+    { "src": "sanitize.jpg", "id": 13, "name": "UV Toothbrush Sanitizer", "category": "electrical", "price": "$45.99" },
+    { "src": "Sonic.jpg", "id": 14, "name": "Sonic Cleaning System", "category": "electrical", "price": "$129.99" },
+    { "src": "pack.jpg", "id": 16, "name": "Kids Fun Toothbrush Set", "category": "kids", "price": "$15.99" },
+    { "src": "paste.jpg", "id": 17, "name": "Children's Fluoride Toothpaste", "category": "kids", "price": "$6.99" },
+    { "src": "brush.jpg", "id": 18, "name": "Cartoon Character Brush", "category": "kids", "price": "$8.99" },
+    { "src": "kids2.jpg", "id": 19, "name": "Kids Electric Toothbrush", "category": "kids", "price": "$29.99" },
+    { "src": "flo2.jpg", "id": 21, "name": "Fluoride Mouthwash", "category": "mouthwash", "price": "$8.99" },
+    { "src": "rinse.jpg", "id": 22, "name": "Antibacterial Rinse", "category": "mouthwash", "price": "$9.99" },
+    { "src": "whiten.jpg", "id": 23, "name": "Whitening Mouthwash", "category": "mouthwash", "price": "$11.99" },
+    { "src": "s.jpg", "id": 24, "name": "Sensitive Gums Formula", "category": "mouthwash", "price": "$10.99" }
+  ],
+  "galleryImages": [
+    { "src": "room.jpg", "alt": "Modern dental office", "category": "Office" },
+    { "src": "tools.jpg", "alt": "Dental equipment", "category": "Equipment" },
+    { "src": "procedure.jpg", "alt": "Dental procedure", "category": "Procedures" },
+    { "src": "team.jpg", "alt": "Dental team", "category": "Team" },
+    { "src": "patient.jpg", "alt": "Patient consultation", "category": "Consultation" },
+    { "src": "tech.jpg", "alt": "Dental technology", "category": "Technology" },
+    { "src": "smile.jpg", "alt": "Smile makeover", "category": "Results" },
+    { "src": "kids.jpg", "alt": "Pediatric dentistry", "category": "Pediatric" },
+    { "src": "ortho.jpg", "alt": "Orthodontic treatment", "category": "Orthodontics" }
+  ]
+}

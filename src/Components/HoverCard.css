@@ -1,0 +1,130 @@
+.hover-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  height: 100%;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.hover-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.15);
+}
+
+.hover-card-image-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.hover-card-image {
+  transition: transform 0.3s ease;
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.hover-card:hover .hover-card-image {
+  transform: scale(1.05);
+}
+
+.hover-card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to top, rgba(30, 58, 138, 0.85), rgba(30, 58, 138, 0.5));
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 20px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.hover-card-overlay.visible {
+  opacity: 1;
+}
+
+.hover-card-content {
+  text-align: center;
+  color: white;
+  transform: translateY(20px);
+  transition: transform 0.3s ease;
+  width: 100%;
+}
+
+.hover-card-content.visible {
+  transform: translateY(0);
+}
+
+.hover-card-title {
+  font-weight: 700;
+  margin-bottom: 5px;
+  font-size: 1.2rem;
+}
+
+.hover-card-category {
+  font-weight: 500;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.hover-card-description {
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+
+.hover-card-price {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 0;
+}
+
+/* Product card specific styles */
+.product-card .hover-card-overlay {
+  background: linear-gradient(to top, rgba(30, 58, 138, 0.9), rgba(30, 58, 138, 0.6));
+}
+
+/* Gallery card specific styles */
+.gallery-card .hover-card-overlay {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.5));
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hover-card-title {
+    font-size: 1.1rem;
+  }
+  
+  .hover-card-category {
+    font-size: 0.8rem;
+  }
+  
+  .hover-card-price {
+    font-size: 1rem;
+  }
+  
+  .hover-card-image {
+    height: 200px;
+  }
+}
+
+/* Accessibility improvements */
+.hover-card:focus-within {
+  outline: 2px solid var(--bs-blue-500);
+  outline-offset: 2px;
+}
+
+.hover-card-overlay:focus {
+  opacity: 1;
+}
+
+.hover-card-overlay:focus .hover-card-content {
+  transform: translateY(0);
+}
